@@ -1,0 +1,6 @@
+# Informes que generan los ejercicios al ejecutarse · Reports created by the exercises
+e[ns]/exercises/*.md
+e[ns]/solutions/*.md
+# Paquetes y diapositivas en HTML · Packages and HTML slides
+packages/
+*.html
